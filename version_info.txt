@@ -1,0 +1,49 @@
+================================================================================
+ARKANOID NEON - VERSION HISTORY / SURUM GECMISI
+================================================================================
+Package ID : com.senayazilim.arkanoidapp
+Publisher  : Sena Yazilim (info@senayazilim.com)
+Web        : https://senayazilim.com/products/ArkanoidGame
+Repository : https://github.com/senayazilim/ArkanoidGame
+================================================================================
+
+[v1.0.0] - 2026-12-28 (Initial Public Release / Ilk Kararli Surum)
+--------------------------------------------------------------------------------
+- Tum beta gelistirme asamalari birlestirilerek ilk kararli Android (.APK) surumu yayinlandi.
+- Kurumsal paket kimligi com.senayazilim.arkanoidapp ve iletisim info@senayazilim.com olarak yapilandirildi.
+- Hakkinda ekranina urun bilgi sayfasi baglantisi (https://senayazilim.com/products/ArkanoidGame) eklendi.
+- Top Vaus raketine yapisik durumdayken otomatik lazer atisinin devre disi kalmasi saglandi.
+- Turkce dinamik font atlasi okunabilirlik (Read/Write) iyilestirmesi yapildi.
+- Gorevler & Basarimlar, Hangar ve Ana Menu kart yukseklikleri ve metin yerlesimleri optimize edildi.
+
+[v0.5.0-beta] - Beta 5: Endless Mode, Daily Missions & Achievements
+--------------------------------------------------------------------------------
+- Sonsuz Mod (Endless Mode): 8 sutunlu simetrik prosedurel dalga ureticisi, artan zorluk ve her 5. dalgada Boss Savasi.
+- Gunluk Gorevler: UTC tarihine gore her gun yenilenen 3 gunluk gorev (6 gorevlik havuz).
+- Basarimlar: 6 kalici basarim (Tugla Ustasi, Kombo Krali, Boss Avcisi, Atari Kidemlisi, Sonsuz Hayatta Kalan, Stil Koleksiyoncusu).
+- Ana Menuye Sonsuz Mod, Gorevler & Basarimlar (odul bildirim rozeti ile) butonlari ve ayri Endless rekor takibi eklendi.
+
+[v0.4.0-beta] - Beta 4: Roguelite Perks, Meta-Progression & Cosmetics Hangar
+--------------------------------------------------------------------------------
+- Bolum sonu 3'lu Roguelite yetenek karti secimi (7 kalici yetenek: Genis Vaus, Guc Cekirdegi, Ikiz Firlatma, Patlayici Darbe, Lazer Asiri Yuk, Kapsul Miknatisi, Yasam Cekirdegi).
+- Kalici Neon Kredi ekonomisi ve Ana Menu ekrani eklendi.
+- Tasarim Hangari: 12 acilabilir kozmetik tasarim (4 Raket, 4 Top, 4 Arena temasi).
+
+[v0.3.0-beta] - Beta 3: Special Bricks & Boss Battles
+--------------------------------------------------------------------------------
+- Ozel tugla turleri eklendi: Zirhli Gumus, Patlayici TNT (3x3 zincirleme patlama), Elektrikli (zincirleme yildirim arki), Hareketli devriye ve Altin tuglalar.
+- Bolum Sonu Boss Savaslari: Klasik modda her 4. bolumde 2 fazli (Ofkeli Faz 2) Boss karsilasmasi, kacinmali plazma atislari, can esiklerinde kapsul dusurme ve canli HUD Boss Can Cubugu.
+
+[v0.2.0-beta] - Beta 2: Power-Up Capsules, Rule Presets & Localization
+--------------------------------------------------------------------------------
+- 7 dusen guc kapsulu eklendi: E (Genislet), C (Yapiskan Raket / Miknatis), M (3x Coklu Top), L (Ikiz Lazer), F (Ates Topu), S (Yavaslat), +1 (Ekstra Can).
+- Alt ekranda aktif guclendirmeler icin canli geri sayim seridi (E14, C16, L12, F10, S10, M3) eklendi.
+- Ayarlar ekrani ve 3 kural profili: 1986 Arkanoid (Taito), DX-Ball / Brick Breaker+ ve Ozel (Ates topu hasari 1-10, delip gecme, altin kirma, yapiskan rakette kapsul dondurma, top hizi, kapsul orani, baslangic cani).
+- Canli Turkce / Ingilizce dil destegi, ozel uygulama simgesi ve Hakkinda (Telif Hakki) ekrani eklendi.
+
+[v0.1.0-beta] - Beta 1: Core Classic Arkanoid Prototype
+--------------------------------------------------------------------------------
+- Unity 6 (2D URP, C#) ile 9:16 dikey ekran tek elle oynanis temel mimarisi kuruldu.
+- Klasik Vaus raket kontrolu (dokunmatik/fare surukleme + klavye A/D, ok tuslari, Space ile firlatma).
+- Sabit hizli top fizigi, raket acili sekme, yatay sonsuz dongu korumasi ve 3 can sistemi.
+- 8 klasik Arkanoid bolum dizilimi, ObjectPool<T> tabanli sifir-GC mobil performans yapisi ve 14 prosedurel arcade ses efekti.
